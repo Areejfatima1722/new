@@ -42,7 +42,7 @@ function Home() {
         <p>This is home page content</p>
         <img
           src="https://images.unsplash.com/photo-1519389950473-47ba0277781c"
-          className="mx-auto mt-4 w-[300px]"
+          className="mx-auto mt-4 w-75"
         />
       </div>
     </div>
@@ -64,7 +64,7 @@ function Contact() {
   return (
     <div className="p-6 text-center">
       <h2 className="text-2xl font-bold">Contact Page</h2>
-      <p>Email: example@gmail.com</p>
+      <p>Email:af172256@gmail.com </p>
     </div>
   );
 }
